@@ -1,0 +1,31 @@
+# 数据文件
+data/**
+*.csv
+*.json
+*.xml
+
+# 模型文件
+*.pth
+*.ckpt
+models/
+
+# 图数据库
+neo4j-data/
+
+# 构建输出
+dist/
+build/
+__pycache__/
+*.pyc
+
+# 依赖
+node_modules/
+.venv/
+venv/
+
+# 日志
+*.log
+logs/
+
+# 版本控制
+.git/

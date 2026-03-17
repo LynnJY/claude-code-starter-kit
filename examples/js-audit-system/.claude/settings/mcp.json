@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "memory-bank": {
+      "command": "uvx",
+      "args": ["memory-bank"],
+      "env": {
+        "MEMORY_BANK_ROOT": "C:\\Users\\liujingyuan.WIN-0J0S9H1VP5H\\.claude\\memory-bank"
+      },
+      "disabled": false
+    }
+  }
+}
